@@ -1,8 +1,13 @@
 const headerSection = document.querySelector('.header-section');
 
+const leftArrow = document.querySelector('.scroller-arrow-left');
+const rightArrow = document.querySelector('.scroller-arrow-right');
+const radio1 = document.getElementById('radio1');
+const radio2 = document.getElementById('radio2');
+const radio3 = document.getElementById('radio3');
+
 function toggleBurgerMenu() {
     const headerMenu = document.querySelector('.burger-menu');
-    console.log('toggleBurgerMenu called');
     headerMenu.classList.toggle('hide');
 }
 
@@ -10,4 +15,24 @@ headerSection.addEventListener('click', (event) => {
     if (event.target.classList.contains('header-burger') || event.target.classList.contains('burger-menu') || event.target.classList.contains('burger-close-btn') || event.target.closest('.header-burger') || event.target.closest('.burger-close-btn')) {
         toggleBurgerMenu();
     }
-});  
+});
+
+leftArrow.addEventListener('click', () => {
+    if(radio2.checked) {
+        radio1.checked = true;
+    };
+
+    if(radio3.checked) {
+        radio2.checked = true;
+    };
+});
+
+rightArrow.addEventListener('click', () => {
+    if(radio2.checked) {
+        radio3.checked = true;
+    };
+
+    if(radio1.checked) {
+        radio2.checked = true;
+    };
+});
