@@ -12,7 +12,7 @@ function toggleBurgerMenu() {
 }
 
 headerSection.addEventListener('click', (event) => {
-    if (event.target.classList.contains('header-burger') || event.target.classList.contains('burger-menu') || event.target.classList.contains('burger-close-btn') || event.target.closest('.header-burger') || event.target.closest('.burger-close-btn')) {
+    if (event.target.classList.contains('header-burger') || event.target.classList.contains('burger-menu') || event.target.classList.contains('burger-close-btn') || event.target.closest('.header-burger') || event.target.closest('.burger-close-btn') || event.target.closest('.burger-menu-list-item')) {
         toggleBurgerMenu();
     }
 });
