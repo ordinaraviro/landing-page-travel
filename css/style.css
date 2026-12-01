@@ -340,6 +340,7 @@ h2{
     display: flex;
     flex-direction: row;
     gap: 60px;
+    padding: 0 30px;
     transition: transform 400ms;
 }
 
@@ -611,6 +612,14 @@ h3{
 
     .explore-search{
         width: 100%;
+    }
+
+    .scroller-img{
+        max-height: 90vw;
+        max-width: 90vw;
+        background-position: center;
+        background-size: contain;
+        padding-top: 78vw;
     }
 }
 
