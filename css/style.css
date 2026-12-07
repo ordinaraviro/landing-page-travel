@@ -180,6 +180,16 @@ h2{
     cursor: pointer;
 }
 
+.login-popup-overlay{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
 .separator {
     display: flex;
     align-items: center;
