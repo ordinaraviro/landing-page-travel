@@ -180,6 +180,50 @@ h2{
     cursor: pointer;
 }
 
+.login-popup-overlay{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #6b7f87;
+    margin: 20px 0;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(0,0,0,.15);
+}
+
+.social-btn,
+.sign-btn {
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.facebook-btn {
+    background: #2d7df0;
+    color: white;
+}
+
+.google-btn {
+    background: white;
+    color: #555;
+}
+
 .plan-trip-section{
     padding-top: 120px;
     height: 765px;

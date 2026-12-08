@@ -6,6 +6,8 @@ const radio1 = document.getElementById('radio1');
 const radio2 = document.getElementById('radio2');
 const radio3 = document.getElementById('radio3');
 
+const headerLoginBtn = document.querySelector('.header-login-btn');
+
 function toggleBurgerMenu() {
     const headerMenu = document.querySelector('.burger-menu');
     headerMenu.classList.toggle('hide');
@@ -36,3 +38,9 @@ rightArrow.addEventListener('click', () => {
         radio2.checked = true;
     };
 });
+
+headerLoginBtn.addEventListener('click', (event) => {
+    const loginPopupOverlay = document.querySelector('.login-popup-overlay');
+    loginPopupOverlay.classList.remove('hide');
+});
+
