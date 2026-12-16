@@ -7,6 +7,7 @@ const radio2 = document.getElementById('radio2');
 const radio3 = document.getElementById('radio3');
 
 const headerLoginBtn = document.querySelector('.header-login-btn');
+const loginPopupOverlay = document.querySelector('.login-popup-overlay');
 
 function toggleBurgerMenu() {
     const headerMenu = document.querySelector('.burger-menu');
@@ -40,7 +41,11 @@ rightArrow.addEventListener('click', () => {
 });
 
 headerLoginBtn.addEventListener('click', (event) => {
-    const loginPopupOverlay = document.querySelector('.login-popup-overlay');
     loginPopupOverlay.classList.remove('hide');
 });
 
+loginPopupOverlay.addEventListener('click', (event) => {
+    if (event.target.classList.contains('login-popup-overlay') || event.target.classList.contains('login-popup-close-btn')) {
+        loginPopupOverlay.classList.add('hide');
+    }
+});
