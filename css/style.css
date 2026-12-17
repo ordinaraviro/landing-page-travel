@@ -202,7 +202,7 @@ h2{
     gap: 20px;
     padding: 25px 45px;
     border-radius: 16px;
-    background: linear-gradient(#FFFFFF, var(--color-primary));
+    background: linear-gradient(#FFFFFF, #7EAAB2);
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
 }
 
@@ -213,6 +213,13 @@ h2{
 
 .form-group {
     width: 100%;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'Aleo';
+    font-size: 16px;
+    color: var(--color-primary);
 }
 
 .login-popup-input {
@@ -244,11 +251,37 @@ h2{
 
 .social-btn,
 .sign-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
     width: 100%;
     height: 54px;
     border: none;
     border-radius: 10px;
     cursor: pointer;
+    font-family: 'Red Hat Text';
+    font-size: 20px;
+}
+
+.sign-btn {
+    background: var(--color-primary);
+    color: white;
+}
+
+.forgot-text, .register-text a{
+    font-family: 'Aleo';
+    font-size: 16px;
+    color: var(--color-primary);
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.register-text {
+    font-family: 'Aleo';
+    font-size: 16px;
+    color: rgba(13, 96, 111, 0.5);
 }
 
 .facebook-btn {
@@ -258,7 +291,7 @@ h2{
 
 .google-btn {
     background: white;
-    color: #555;
+    color: var(--color-primary);
 }
 
 .plan-trip-section{
