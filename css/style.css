@@ -199,7 +199,7 @@ h2{
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 10px;
     padding: 25px 45px;
     border-radius: 16px;
     background: linear-gradient(#FFFFFF, #7EAAB2);
@@ -241,10 +241,16 @@ h2{
     margin: 20px 0;
 }
 
-.separator::before,
-.separator::after {
+.top-separator::before,
+.top-separator::after {
     content: "";
     flex: 1;
+    height: 1px;
+    background: rgba(0,0,0,.15);
+}
+
+.bottom-separator {
+    content: "";
     height: 1px;
     background: rgba(0,0,0,.15);
 }
