@@ -48,8 +48,14 @@ headerLoginBtn.addEventListener('click', (event) => {
 });
 
 loginPopupOverlay.addEventListener('click', (event) => {
-    if (event.target.classList.contains('login-popup-overlay') || event.target.classList.contains('login-popup-close-btn')) {
+    if (event.target.classList.contains('login-popup-overlay')) {
         loginPopupOverlay.classList.toggle('hide');
+    }
+});
+
+registerPopupOverlay.addEventListener('click', (event) => {
+    if (event.target.classList.contains('register-popup-overlay')) {
+        registerPopupOverlay.classList.toggle('hide');
     }
 });
 
