@@ -7,6 +7,10 @@ const radio2 = document.getElementById('radio2');
 const radio3 = document.getElementById('radio3');
 
 const headerLoginBtn = document.querySelector('.header-login-btn');
+const loginPopupOverlay = document.querySelector('.login-popup-overlay');
+const registerPopupOverlay = document.querySelector('.register-popup-overlay');
+const registerLink = document.querySelector('.register-link');
+const loginLink = document.querySelector('.login-link');
 
 function toggleBurgerMenu() {
     const headerMenu = document.querySelector('.burger-menu');
@@ -40,7 +44,27 @@ rightArrow.addEventListener('click', () => {
 });
 
 headerLoginBtn.addEventListener('click', (event) => {
-    const loginPopupOverlay = document.querySelector('.login-popup-overlay');
     loginPopupOverlay.classList.remove('hide');
 });
 
+loginPopupOverlay.addEventListener('click', (event) => {
+    if (event.target.classList.contains('login-popup-overlay')) {
+        loginPopupOverlay.classList.toggle('hide');
+    }
+});
+
+registerPopupOverlay.addEventListener('click', (event) => {
+    if (event.target.classList.contains('register-popup-overlay')) {
+        registerPopupOverlay.classList.toggle('hide');
+    }
+});
+
+registerLink.addEventListener('click', () => {
+    loginPopupOverlay.classList.toggle('hide');
+    registerPopupOverlay.classList.toggle('hide');
+});
+
+loginLink.addEventListener('click', () => {
+    registerPopupOverlay.classList.toggle('hide');
+    loginPopupOverlay.classList.toggle('hide');
+});
